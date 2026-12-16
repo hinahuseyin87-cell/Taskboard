@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskBoard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+        <nav class="navbar">
+      <ul class="nav-links">
+        <li><h2 class="logo"><i>TaskBoard</i></h2></li>
+        <li><img src="bluelogo.png" alt="TaskBoard Logo" class="logo-img"></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="board.html">Taskboard</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+  <h2>My TaskBoard</h2>
+  <form>
+    <input type="text" placeholder="Enter a task" id="taskInput">
+    <textarea placeholder="Enter task description" id="taskDescription"></textarea>
+    <select id="taskStatus">
+      <option value="todo">To Do</option>
+      <option value="inprogress">In Progress</option>
+      <option value="done">Done</option>
+    </select>
+    <button type="button" id="addTaskButton">Add Task</button>
+  </form>
+  <div class="task-columns">
+    <div class="task-column" id="todoColumn">
+      <h2>To Do</h2>
+      <div class="task-list" id="todoList"></div>
+    </div>
+    <div class="task-column" id="inprogressColumn">
+      <h2>In Progress</h2>
+      <div class="task-list" id="inprogressList"></div>
+    </div>
+    <div class="task-column" id="doneColumn">
+      <h2>Done</h2>
+      <div class="task-list" id="doneList"></div>
+      </div>
+    </div>
+    <footer>
+    <p>&copy; 2026 TaskBoard. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+  </body>
+</html>
